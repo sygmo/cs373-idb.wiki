@@ -5,7 +5,7 @@
 ### [UML Model / Flask Model](https://github.com/sygmo/cs373-idb/wiki/UML-Model---Flask-Model)
 ### RESTful API
 ### [Apiary Summary](https://github.com/sygmo/cs373-idb/wiki/Apiary-Summary)
-### Commands for Running our Application on our Rackspace Server
+### [Commands for Running our Application on our Rackspace Server](https://github.com/sygmo/cs373-idb/wiki/Commands-for-Running-our-Application-on-our-Rackspace-Server)
 ### Serving Pages with Flask
 ### Bootstrap
 # Unit Tests
