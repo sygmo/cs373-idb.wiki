@@ -1,5 +1,5 @@
 # Introduction
-## Problem
+## [Problem](https://github.com/sygmo/cs373-idb/wiki/Problem)
 ## Use Cases
 # Design
 ## UML Model/Flask Model
