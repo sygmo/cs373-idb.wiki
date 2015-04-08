@@ -4,7 +4,7 @@
 # Design
 ### [UML Model / Flask Model](https://github.com/sygmo/cs373-idb/wiki/UML-Model---Flask-Model)
 ### RESTful API
-### Apiary Summary
+### [Apiary Summary](https://github.com/sygmo/cs373-idb/wiki/Apiary-Summary)
 ### Commands for Running our Application on our Rackspace Server
 ### Serving Pages with Flask
 ### Bootstrap
