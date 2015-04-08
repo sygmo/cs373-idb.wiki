@@ -1,6 +1,6 @@
 # Introduction
 ## [Problem](https://github.com/sygmo/cs373-idb/wiki/Problem)
-## Use Cases
+## [Use Cases](https://github.com/sygmo/cs373-idb/wiki/Use-Cases)
 # Design
 ## UML Model/Flask Model
 * Data Model Relationships
