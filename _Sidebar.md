@@ -8,4 +8,4 @@
 ### [Commands for Running our Application on our Rackspace Server](https://github.com/sygmo/cs373-idb/wiki/Commands-for-Running-our-Application-on-our-Rackspace-Server)
 ### [Serving Pages with Flask](https://github.com/sygmo/cs373-idb/wiki/Serving-Pages-with-Flask)
 ### [Bootstrap](https://github.com/sygmo/cs373-idb/wiki/Bootstrap)
-# Unit Tests
+# [Unit Tests](https://github.com/sygmo/cs373-idb/wiki/Unit-Tests)
