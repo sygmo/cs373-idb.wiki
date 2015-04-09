@@ -12,6 +12,8 @@ Seeing the API results using the website:
 http://localhost:8080/api/<model name>
 (ex. http://localhost:8080/api/constellation)
 
+Going to another page if there's multiple pages:
+http://localhost:8080/api/constellation?page=2
 
 
 
