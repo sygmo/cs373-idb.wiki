@@ -1,32 +1,23 @@
-Documentation page: https://flask-restless.readthedocs.org/en/latest/
+# Flask Rest-Less
+**Documentation page:** https://flask-restless.readthedocs.org/en/latest/
 Why we're using Flask-Restless (from documentation page):
 Flask-Restless provides simple generation of ReSTful APIs for database models defined using SQLAlchemy (or Flask-SQLAlchemy). The generated APIs send and receive messages in JSON format.
 
 To check what's installed:
-pip list
+`pip list`
 
 Download and install Flask-Restless
-pip install Flask-Restless
+`pip install Flask-Restless`
 
 Seeing the API results using the website:
-http://localhost:8080/api/<model name>
-(ex. http://localhost:8080/api/constellation)
+[Moon API](http://104.130.244.239/api/moon)
 
 Going to another page if there's multiple pages:
-http://localhost:8080/api/constellation?page=2
-
-
-
-
-
-
-
-
-
-
+[http://104.130.244.239/api/moon?=page2](http://104.130.244.239/api/moon?=page2)
 
 
 ---
+# Flask-RESTful
 Documentation page: https://flask-restful.readthedocs.org/en/0.3.2/
 
 Why we're using Flask-RESTFUL (from documentation page):
