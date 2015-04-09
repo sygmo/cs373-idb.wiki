@@ -1,4 +1,3 @@
-# Flask Rest-Less
 **Documentation page:** https://flask-restless.readthedocs.org/en/latest/
 Why we're using Flask-Restless (from documentation page):
 Flask-Restless provides > simple generation of ReSTful APIs for database models defined using SQLAlchemy (or Flask-SQLAlchemy). The generated APIs send and receive messages in JSON format.
