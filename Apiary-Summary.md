@@ -3,6 +3,7 @@ Apiary helps document API design (an API mockup) and allows team members to cont
 Figure 3: API editor
 The API design teaches the user about the attributes of our tables, what format and information users will get with an HTTP GET request, and try the call requests on a Mocker Server. The requests return dictionaries that are formatted in JSON and can be parsed by the user for information.
 Our API has resources for our pages: constellations, exoplanets, family, moon, planet, and star. Using our API, users can get a list of those resource objects or a single resource object. 
+
 Dependencies
 
 Flask==0.10.1
