@@ -30,11 +30,33 @@ For our dynamic functions, we serve pages like this:
 
 All html files are templates and are stored in the /templates directory. Flask is also used in these html files.
 Right now we are using it for the following cases:
-The ability to insert our navbar in each template.
+The ability to insert our navbar in each template, to display variable returned through the query, for loops to display a whole query, insert static files into the page, and if/else statements to display images and history if the object is within the home family.
     
-Example:
+Example for how to include the navbar:
             `{% include 'navbar.html' %} `
 This is included at the top of each body element in each page. It will include html from another file relative to the location in the file.
+
+Example of if statement:
+`{% if moons > 0 %}`
+	`{% for x in all_moons %}`
+		`<div class="col-lg-4 col-sm-6 text-center offset 0">`
+		    `<img class="img-responsive img-center" src="../static/{{ x[0].photo }}" alt="{{ x[0].name }}">`
+		    `<h3><a href="/moons/{{ x[0].name }}">{{ x[0].name }}</a></h3>`
+		`</div>`
+	`{% endfor %}`
+`{% endif %}`
+
+Example of for loop:
+`{% for x in all_moons %}`
+	`<div class="col-lg-4 col-sm-6 text-center offset 0">`
+		`<img class="img-responsive img-center" src="../static/{{ x[0].photo }}" alt="{{ x[0].name }}">`
+		`<h3><a href="/constellations/{{ x[0].name }}">{{ x[0].name }}</a></h3>`
+	`</div>`
+`{% endfor %}`
+
+Example of displaying variable from query:
+    <td>{{temperature}} K</td> <!-- displays a variable called temperature in a table -->
+
 Inserting files into the html.
     Examples:
             `{{ url_for('static', filename='css/bootstrap.min.css') }}`
