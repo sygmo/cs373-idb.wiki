@@ -40,7 +40,7 @@ Example for how to include the navbar:
             `{% include 'navbar.html' %} `
 This is included at the top of each body element in each page. It will include html from another file relative to the location in the file.
 
-Example of if statement:
+* Example of if statement:
 `{% if moons > 0 %}`
 	`{% for x in all_moons %}`
 		`<div class="col-lg-4 col-sm-6 text-center offset 0">`
@@ -50,7 +50,7 @@ Example of if statement:
 	`{% endfor %}`
 `{% endif %}`
 
-Example of for loop:
+* Example of for loop:
 `{% for x in all_moons %}`
 	`<div class="col-lg-4 col-sm-6 text-center offset 0">`
 		`<img class="img-responsive img-center" src="../static/{{ x[0].photo }}" alt="{{ x[0].name }}">`
@@ -58,8 +58,8 @@ Example of for loop:
 	`</div>`
 `{% endfor %}`
 
-Example of displaying variable from query:
-    <td>{{temperature}} K</td> <!-- displays a variable called temperature in a table -->
+* Example of displaying variable from query:
+    `<td>{{temperature}} K</td> <!-- displays a variable called temperature in a table -->`
 
 * Inserting files into the html.
     Examples:
