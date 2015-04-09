@@ -10,19 +10,24 @@ Right now, all of the pages are static for the web application.  We include the 
 if __name__ == "__main__":
 app.run(host='0.0.0.0', port=8080)                                                                                                                                                       
 We are running the application using nginx and uwsgi right now, but if we just wanted to run the python file __init__.py, the above app.run line would be necessary. We have port 8080 open if we wanted to do this.  
-These allow Flask to work with our application and run. To render each page, there must be a separate function for each template page. The following example is the standard format for serving a page through flask.
+These allow Flask to work with our application and run. To render each page, there must be a separate function for each template page. The following examples is the standard format for serving a page through flask.
+
+For our static functions, we serve a page like this:
 @app.route(‘/example’)
 def examplepage():
     return render_template("example.html")
-All html files are templates and are stored in the /templates directory. Flask is also used in these html files. Right now we are using it for the following cases:
+All html files are templates and are stored in the /templates directory. Flask is also used in these html files. 
+
+For our dynamic functions, we serve pages like this:
+
+Right now we are using it for the following cases:
 The ability to insert our navbar in each template.
     
 Example:
             {% include 'navbar.html' %} 
-This is included at the top of each body element in each static page. It will include html from another file relative to the location in the file.
-Inserting static files into the html.
+This is included at the top of each body element in each page. It will include html from another file relative to the location in the file.
+Inserting files into the html.
     Examples:
             {{ url_for('static', filename='css/bootstrap.min.css') }}
-            {{ url_for('static', filename='images/andromeda.jpg') }}
             {{ url_for('static', filename='js/jquery-2.1.3.min.js') }}
 The first parameter ‘static’ is the folder relative to the root where the content is stored, which is static for this project. Filename is the relative path to a file with the data in the static folder. Flask will use this file as the source of the data.
