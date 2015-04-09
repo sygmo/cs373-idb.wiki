@@ -6,22 +6,29 @@ Flask-Restless provides a simple generation of ReSTful APIs for database models 
 
 **How to Use Flask-RESTless:**
 
-REST allows us to make GET, PUT, POST, and DELETE using html.
+REST allows us to make data requests: GET, PUT, POST, and DELETE using html.
 
 Contrary to its name, Flask-RESTless is a RESTful API.
 
 To check what's installed:
 `pip list`
 
-Download and install Flask-Restless
+1. Download and install Flask-Restless
 `pip install Flask-Restless`
 
-Implement Flask-RESTless
+2. Implement Flask-RESTless
+* Import the APIManager from Flask-Restless
+* Create the APIManager
+* Create an API for each model and list what requests are needed such as GET
 
-Seeing the API results using the website:
+**Seeing the API results using the website:**
+The general format for seeing an API is <website>/api/<model>
 [Moon API](http://104.130.244.239/api/moon)
 
-Going to another page if there's multiple pages:
+The general format for seeing a specific id of of a model is <website>/<api>/<model>/<model member id>
+[Moon Member with ID = 1] (http://104.130.244.239/api/moon/1)
+
+Going to another page if there's multiple pages: <website>/api/<model>?=page<page #>
 [http://104.130.244.239/api/moon?=page2](http://104.130.244.239/api/moon?=page2)
 
 
