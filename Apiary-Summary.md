@@ -1,3 +1,4 @@
+# What is Apiary?
 Apiary helps document API design (an API mockup) and allows team members to contribute to the shared API editor (Figure 3). Apiary can connect with GitHub, so that when team members press “Save and Publish”, the API BluePrint gets saved onto GitHub and allows version control.
  
 Figure 3: API editor
