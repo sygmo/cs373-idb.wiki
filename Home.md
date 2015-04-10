@@ -15,7 +15,7 @@ Chris Metcalf
 If you look on the right side-bar, you'll see that we have a total of:
 
 * 11 pages
-* 3574 words
+* 3779 words
 
 ## Goal of Our Wiki
 Our goal is to help share how we implemented our website, why we chose to use certain technology, and what our thoughts were behind designing the website:
