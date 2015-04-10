@@ -1,3 +1,4 @@
+# Running Star Lords on Rackspace
 Our application runs on the Rackspace server with IP: http://104.130.244.239
 We SSH onto our server using: ssh -i .ssh/id_rsaRack root@104.130.244.239
 Once we’re logged in, we can pull the newest files from GitHub onto our server using git pull.
