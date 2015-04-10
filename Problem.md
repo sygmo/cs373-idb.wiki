@@ -1,4 +1,6 @@
 # Why We Chose to Explore The Universe
 Star Lords exists to rule over (and map) the universe’s heavenly bodies. The cosmos is infinitely vast and the Earth just one small part of it. Few people are actively aware of the many varied worlds that exist both within and outside of our solar system, much less aware of the hierarchies and categorizations used to define them. The purpose of Star Lords is to make this wider universe accessible by showing the relationships between planets and their stars, stars and their star clusters, and to show how even bodies separated by thousands of light-years may still be related as “families” - members of the same cosmic neighborhood.
 
+One of the hardest parts of this project and one of the key concerns is deciding what to include and what not to include. The universe is exponentially large and hard to measure. Another challenge is learning about the different attributes of the universe. How do we decide the difference between atmosphere and composition of a planet? What information will the user find useful? How do we display the information in a way that is clear, fun, and entertaining to the user? What technologies need to be implemented? 
+
 Come join us as we learn more about the universe. 
