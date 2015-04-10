@@ -1,3 +1,4 @@
+### [Title] (https://github.com/sygmo/cs373-idb/wiki/Title)
 # Introduction
 ### [Problem](https://github.com/sygmo/cs373-idb/wiki/Problem)
 ### [Use Cases](https://github.com/sygmo/cs373-idb/wiki/Use-Cases)
