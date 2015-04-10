@@ -18,7 +18,7 @@ To check what's installed:
 2. Implement Flask-Restless
 * Import the APIManager from Flask-Restless
 * Create the APIManager
-* Create an API for each model and list what requests are needed such as GET: we decided to only use GET because we don't want users to be able to modify our database. Currently, users are able to get our six models: stars, constellations, families, planet, exoplanet, and moon. Users can use our API to get a list of any of the models or specific elements of the models (using the element's id).
+* Create an API for each model and list what requests are needed such as GET: we decided to only use GET because we don't want users to be able to modify our database. Currently, users are able to get our six models: stars, constellations, families, planet, exoplanet, and moon. Users can use our API to get a list of any of the models or specific elements of the models (using the element's id). If users were able to do POST, PUT, or DELETE, users could modify our data in ways that weren't intended. Thus, only allowing for GET calls 
 
 # Seeing the API results using the website:
 The general format for seeing an API is <website>/api/<model>
