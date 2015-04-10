@@ -1,5 +1,5 @@
 # [Title] 
-### [Title Page](https://github.com/sygmo/cs373-idb/wiki/Title)
+### [Title Page](https://github.com/sygmo/cs373-idb/wiki)
 # Introduction
 ### [Problem](https://github.com/sygmo/cs373-idb/wiki/Problem)
 ### [Use Cases](https://github.com/sygmo/cs373-idb/wiki/Use-Cases)
