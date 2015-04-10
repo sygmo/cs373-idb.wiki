@@ -20,8 +20,19 @@ To check what's installed:
 * Create the APIManager
 * Create an API for each model and list what requests are needed such as GET
 
-# Allowing Only GET Calls
+# What Types of Calls Can Users Make?
+## Allowing Only Get Calls
 We decided to only use GET because we don't want users to be able to modify our database. Currently, users are able to get our six models: stars, constellations, families, planet, exoplanet, and moon. Users can use our API to get a list of any of the models or specific elements of the models (using the element's id). If users were able to do POST, PUT, or DELETE, users could modify our data in ways that weren't intended. Thus, only allowing for GET calls 
+
+## Error Messages When Calls Don't Exist
+Sometimes a user of our API may incorrectly call our API by calling a page that doesn't exist. When that occurs, the user will see an error message such as:
+
+> Not Found
+
+> The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+
+In another case, the user could incorrectly call a model's id that doesn't exist. For example, maybe there are only 972 moons in our database. But the user calls moon with id 9889. As a result, the user will receive an empty set of brackets.
+> {}
 
 # Seeing the API Results Using the Website:
 The general format for seeing an API is <website>/api/<model>
