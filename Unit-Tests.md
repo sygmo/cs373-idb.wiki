@@ -1,3 +1,4 @@
+# On The Importance of Unit Tests
 Before the tests are run, the setUp() function creates a new Sqlite database and fills it with the tables inside our SQLAlchemy data model, which is contained inside models.py. Sqlite is used instead of Postgres to allow the tests run from any machine without any restrictions of connection. This is due to the fact that Postgres requires a connection in order to be accessed unlike Sqlite, which creates a single local file with the data and can be easily accessed. A lock is also created to prevent any concurrency problems within the test cases.
 The unit tests handle four different types of cases within the data model and SQLAlchemy ORM system:
 
