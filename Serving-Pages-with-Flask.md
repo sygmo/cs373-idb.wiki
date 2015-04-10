@@ -1,3 +1,4 @@
+# How nGinx can Serve Flask Pages
 Flask is managed by uWSGI.  uWSGI talks to nginx, and nginx handles contact with the outside world. When a client connects to the server trying to reach our Flask app:
 * nginx opens the connection and proxies it to uWSGI
 * uWSGI handles the Flask instances we have and connects one to the client
