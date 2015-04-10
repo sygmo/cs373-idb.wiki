@@ -1,9 +1,9 @@
 **Documentation page:** https://flask-restless.readthedocs.org/en/latest/
 
-**Why we're using Flask-Restless**
+# Why we're using Flask-Restless
 Contrary to its name, Flask-Restless is a RESTful API for database models. Flask-Restless is defined and called using SQLAlchemy or Flask-SQLAlchemy. Flask-Restless is easy to setup, generates APIs, and sends data to the request in JSON format.
 
-**How to Get Started Using Flask-RESTless:**
+#How to Get Started Using Flask-RESTless:
 
 REST allows us to make data requests: GET, PUT, POST, and DELETE using html.
 
@@ -18,7 +18,7 @@ To check what's installed:
 * Create the APIManager
 * Create an API for each model and list what requests are needed such as GET: we decided to only use GET because we don't want users to be able to modify our database. Currently, users are able to get our six models: stars, constellations, families, planet, exoplanet, and moon. Users can use our API to get a list of any of the models or specific elements of the models (using the element's id).
 
-**Seeing the API results using the website:**
+# Seeing the API results using the website:
 The general format for seeing an API is <website>/api/<model>
 
 -star API: [http://104.130.244.239/api/star] (http://104.130.244.239/api/star)
