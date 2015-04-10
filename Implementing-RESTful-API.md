@@ -1,11 +1,11 @@
 **Documentation page:** https://flask-restless.readthedocs.org/en/latest/
 
-# Why we're using Flask-Restless
+# Why We're Using Flask-Restless
 Contrary to its name, Flask-Restless is a RESTful API for database models. Flask-Restless is defined and called using SQLAlchemy or Flask-SQLAlchemy. Flask-Restless is easy to setup, generates APIs, and sends data to the request in JSON format.
 
 Most of our database's data can be publicly accessed through our API. Calling our API is done through HTTP GET requests to /api/model or /api/model/{id}. When we call GET, a JSON-formatted dictionary is returned to the caller so that the caller can parse the data from our PostgreSQL database and use it their application.
 
-#How to Get Started Using Flask-RESTless:
+#How to Get Started Using Flask-Restless:
 
 REST allows us to make data requests: GET, PUT, POST, and DELETE using html.
 
@@ -50,7 +50,7 @@ Going to another page if there's multiple pages: [website]/api/[model]?=page[pag
 
 ---
 
-Another option for RESTful APIs, similar to Flask-Restless, is Flask-RESTful:
+Another option for RESTful APIs, that we explored and is similar to Flask-Restless, is Flask-RESTful:
 
 # Flask-RESTful
 Documentation page: https://flask-restful.readthedocs.org/en/0.3.2/
