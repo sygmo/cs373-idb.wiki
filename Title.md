@@ -1,6 +1,6 @@
-Welcome to the cs373-idb wiki!
+# Welcome to the cs373-idb wiki!
 
-**Our team is composed of: **
+## Our team is composed of:
 Andres Avila
 
 Megan Knocke
