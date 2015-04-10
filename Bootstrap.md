@@ -1,3 +1,4 @@
+# How We're Using Bootstrap
 Bootstrap is a CSS, HTML, and JS framework that helps in developing responsive web applications. To install, go to http://getbootstrap.com/.
 
 All we needed before adding sorting for tables to get Bootstrap working on our site were the following files, with the following locations in the file structure:
