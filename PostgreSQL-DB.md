@@ -1,6 +1,6 @@
 **Get PostgreSQL for Mac Users:** http://postgresapp.com/
 
-**PostgresSQL website: ** http://www.postgresql.org/about/
+**PostgresSQL website:** http://www.postgresql.org/about/
 
 # What is PostgreSQL?
 
