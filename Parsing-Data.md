@@ -10,7 +10,7 @@ Selenium automates web applications and can be used to browser automation, scrip
 
 For example, our project returns more than 188 exoplanets, 183 stars, and 90 constellations. To research each of those exoplanet, star, and constellation objects and manually enter the data would be extremely time consuming. Instead, parsing the wikipedia pages for the needed information on these objects helps provide a fast and scalable way to get the needed data.
 
-In our db_create file ([https://raw.githubusercontent.com/sygmo/cs373-idb/master/db_create.py](https://raw.githubusercontent.com/sygmo/cs373-idb/master/db_create.py)),the objects being added to the database gained their information from jsoup. Thus, each database objects can be created quickly and accurately.
+In our db_create file ([https://raw.githubusercontent.com/sygmo/cs373-idb/master/db_create.py](https://raw.githubusercontent.com/sygmo/cs373-idb/master/db_create.py)), the objects being added to the database gained their information from jsoup. Thus, each database objects can be created quickly and accurately.
  
 # How to Use Selenium and jsoup
 Jsoup documentation: [http://jsoup.org/](http://jsoup.org/)
