@@ -22,4 +22,4 @@ SQLAlchemy_Searchable searches an entire text for SQLAlchemy models. One of its 
 # Things to Consider When Creating a Search
 As a developer, the developer must keep in mind the best way to present the data to the user. For example, would search results look best as a list of tables? Where do we place the search bar? How many results from a search should be returned? Should there be titles listing what the search was and how the results are displayed?
 
-For our project, the developer loads the search data in a table-like format, sorted by the whether the search was with an and or an or.
+For our project, the developer loads the search data in a table-like format, sorted by the whether the search was with an and or an or. Our project also sorts the data by which model (ex. star, planet, constellations, exoplanets, and moons) the result came from. 
