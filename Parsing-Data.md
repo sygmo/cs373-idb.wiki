@@ -14,6 +14,7 @@ In our db_create file ([https://raw.githubusercontent.com/sygmo/cs373-idb/master
  
 # How to Use Selenium and jsoup
 Jsoup documentation: [http://jsoup.org/](http://jsoup.org/)
+
 Selenium documentation: [http://www.seleniumhq.org/](http://www.seleniumhq.org/)
 
 1. Add jsoup's and selenium into pom.xml file to the project
