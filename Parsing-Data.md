@@ -2,5 +2,10 @@ Data is one of the most important parts of any website and feature. Data gives m
 
 Manually entering data can be time consuming and prone to errors.
 
-Instead, developers can parse data.
+Instead, developers can parse data. Our project parses data using Selenium and JSoup.
+
+Selenium
+
+
+
 
