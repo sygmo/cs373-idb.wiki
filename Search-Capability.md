@@ -18,3 +18,8 @@ SQLAlchemy_Searchable searches an entire text for SQLAlchemy models. One of its 
 4. First, complete all the multi-word table searches with and
 5. Then, complete all the multi-word table searches with or
 6. Render the data into the search page and serve the returned results 
+
+# Things to Consider When Creating a Search
+As a developer, the developer must keep in mind the best way to present the data to the user. For example, would search results look best as a list of tables? Where do we place the search bar? How many results from a search should be returned? Should there be titles listing what the search was and how the results are displayed?
+
+For our project, the developer loads the search data in a table-like format, sorted by the whether the search was with an and or an or.
