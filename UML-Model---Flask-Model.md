@@ -1,6 +1,6 @@
 ## Data Model Relationships: 
 
-We have six tables: family, constellation, exoplanet, planet, and moon (UML.pdf).
+We have six tables: family, constellation, star, exoplanet, planet, and moon (UML.pdf).
   
 **Family:**  Family represents the eight named families of constellations.  Each family has a one to many relationship with the constellation table, meaning that one family contains one or many constellations.  We broke with the traditional classification schema in order to give our own Solar System a family of “Home”, which isn’t a family of constellations, but we wanted a special category for our own Solar System.
    
