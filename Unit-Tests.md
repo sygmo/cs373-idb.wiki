@@ -1,4 +1,4 @@
-# What are Unit Tests
+# What Are Unit Tests
 Unit tests test specific components of our database to make sure our program is running as we expect it to behave.
 
 # How We Used Unit Tests To Test Our Database
