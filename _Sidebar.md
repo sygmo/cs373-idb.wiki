@@ -6,7 +6,7 @@
 # Design
 ### [Apiary Summary](https://github.com/sygmo/cs373-idb/wiki/Apiary-Summary)
 ### [Bootstrap](https://github.com/sygmo/cs373-idb/wiki/Bootstrap)
-### [Commands for Running our Application on our Rackspace Server](https://github.com/sygmo/cs373-idb/wiki/Commands-for-Running-our-Application-on-our-Rackspace-Server)
+### [Commands for Putting Our Application on Our Rackspace Server](https://github.com/sygmo/cs373-idb/wiki/Commands-for-Putting-the-Newest-Version-of-Our-Application-onto-Our-Rackspace-Server)
 ### [Implementing Other Group's API] (https://github.com/sygmo/cs373-idb/wiki/Implementing-Other-Group's-API)
 ### [Parsing Data] (https://github.com/sygmo/cs373-idb/wiki/Parsing-Data)
 ### [PostgresQL] (https://github.com/sygmo/cs373-idb/wiki/PostgreSQL-DB)
