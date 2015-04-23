@@ -5,7 +5,7 @@ Manually entering data can be time consuming and prone to errors.
 
 Instead, developers can parse data. Our project parses data using Selenium and jsoup.
 
-# JSoup Are Helpful For Parsing
+# JSoup Is Helpful For Parsing
 Jsoup is an HTML parser that can powerfully manipulate and extract data using DOM, CSS, URL, and jquery. When JSoup finds the elements on the page with the data, the developer can start parsing. Through jsoup, the developer can decide what HTML to input and extract the data in a useful format to be customized to fit their project's needs.
 
 For example, our project returns more than 188 exoplanets, 183 stars, and 90 constellations. To research each of those exoplanet, star, and constellation objects and manually enter the data would be extremely time consuming. Instead, parsing the wikipedia pages for the needed information on these objects helps provide a fast and scalable way to get the needed data.
