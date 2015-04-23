@@ -29,3 +29,5 @@ This allows the tsvectors to be adding dynamically to the database.
 As a developer, one must keep in mind the best way to present the data to the user. For example, would search results look best as a list of tables? Where do we place the search bar? How many results from a search should be returned? Should there be titles listing what the search was and how the results are displayed?
 
 For our project, the data is loaded into a table-like format, sorted by the whether the search contained an "and" or an "or" keyword. Additionally, our project sorts the data by which model (ex. star, planet, constellations, exoplanets, and moons) the result came from. 
+
+From our model, we decided that every name should be searchable, so every table in model has name as an attribute in the TSVector. We also search on the history/description for each table. Constellation has a meaning column, stars had a Spectral Type column, and exoplanets had discovered and discovery method. Since all of these attributes have a context, we also added them to the TSVector for the respective tables. Any words in these columns (excluding the words such as the, this, a, etc.) are added.
