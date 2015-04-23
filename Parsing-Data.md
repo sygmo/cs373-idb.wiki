@@ -13,7 +13,7 @@ For example, our project returns more than 188 exoplanets, 183 stars, and 90 con
 In our db_create file ([https://raw.githubusercontent.com/sygmo/cs373-idb/master/db_create.py](https://raw.githubusercontent.com/sygmo/cs373-idb/master/db_create.py)), the objects being added to the database gained their information from JSoup. Thus, each database objects can be created quickly and accurately.
  
 # How to Use JSoup
-Jsoup documentation: [http://jsoup.org/](http://jsoup.org/)
+JSoup documentation: [http://jsoup.org/](http://jsoup.org/)
 
 1. Add JSoup's dependency information into pom.xml file for the project
 2. Import JSoup with its node documents, node elements, and select elements
