@@ -10,4 +10,4 @@ The unit tests handle four different types of cases within the data model and SQ
 These four case types are run over all our tables to test if they are being built and accessed correctly.
 
 # In What Situations Did We Use Unit Tests 
-Unit tests were created for checking the different models (models.py), PostgreSQL database (to make sure things were correctly being added/deleted/modified), and our API (how requests and APIs are made)
+Unit tests were created for checking the different models (models.py), PostgreSQL database (to make sure things were correctly being added/deleted/modified), our search, and our API (how requests and APIs are made).
