@@ -3,7 +3,7 @@ Data is one of the most important parts of any website and feature. Data gives m
 
 Manually entering data can be time consuming and prone to errors.
 
-Instead, developers can parse data. Our project parses data using Selenium and jsoup.
+Instead, developers can parse data. Our project parses data using JSoup.
 
 # JSoup Is Helpful For Parsing
 Jsoup is an HTML parser that can powerfully manipulate and extract data using DOM, CSS, URL, and jquery. When JSoup finds the elements on the page with the data, the developer can start parsing. Through jsoup, the developer can decide what HTML to input and extract the data in a useful format to be customized to fit their project's needs.
