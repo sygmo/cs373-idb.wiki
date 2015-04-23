@@ -1,7 +1,7 @@
 # What is Apiary?
 Apiary helps document API design (an API mockup) and allows team members to contribute to the shared API editor. Apiary can connect with GitHub, so that when team members press “Save and Publish”, the API BluePrint gets saved onto GitHub and allows version control.
  
-# API editor
+# API Editor
 The API design teaches the user about the attributes of our tables, what format and information users will get with an HTTP GET request, and try the call requests on a Mock Server. The requests return dictionaries that are formatted in JSON and can be parsed by the user for information.
 Our API has resources for our pages: constellations, exoplanets, family, moon, planet, and star. Using our API, users can get a list of those resource objects or a single resource object. 
 
