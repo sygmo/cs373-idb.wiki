@@ -16,5 +16,7 @@ Bootstrap also has styling and scripts for DataTable. DataTable allows the pages
    > /373-idb/static/js/script.js
 
 The first three files were available online, while script.js is a custom jquery function to allow the DataTable to know the id for the table that needs to be sorted.
+
+The jquery function is called whenever the document is ready. It converts any table with the attribute #sortableTable to a datatable. DataTable converts the table so that it is sortable, and by default it adds a search bar at the top. We decided to remove that searchbar with the attribute "bFilter": false to not distract from the third phase of the project, which involves adding search capability to the entire site. 
      
 
