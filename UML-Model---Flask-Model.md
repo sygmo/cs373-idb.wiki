@@ -28,3 +28,5 @@ In the MK system a luminosity class is added to the spectral class using Roman n
 
 **Planet:**   Each planet has an id, name, distance from the sun, orbital period, length of day, surface temperature, volume, mass, density, surface area, semi-major axis, number of rings, gravity, composition, atmosphere, number of moons, history, fk_star_planet, photo link, and photo. 
 Moon:  Each moon has an id, name, radius, volume, mass, distance from planet, orbital period, surface gravity,  history, fk_planet_moon, photo link, and photo. 
+
+**All Tables:** Each table has a TSVectorType to allow the user to search contextual attributes in the database. Each element must be a text attribute, otherwise there will be a compilation error. Every TEXT attibute other than photo or photo link is searchable.
